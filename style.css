@@ -1,1 +1,90 @@
-*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#20232b;font:16px/1.5 system-ui,Arial,sans-serif}a{color:#3258bb;text-decoration:none}a:hover{text-decoration:underline}.top{background:#fff;border-bottom:1px solid #e6e9ef;padding:18px max(20px,calc((100vw - 900px)/2));display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-size:21px;font-weight:800;color:#242b3c}.top nav{display:flex;align-items:center;gap:16px}.container{max-width:900px;margin:36px auto;padding:0 18px}.heading{display:flex;justify-content:space-between;align-items:center;gap:16px}.heading p,.meta,.hint{color:#737988}.card{background:white;border:1px solid #e3e6ee;border-radius:12px;padding:24px;margin:18px 0;box-shadow:0 2px 6px #00000006}.card h2{margin:6px 0}.card h1{margin-top:0}.post-text{white-space:pre-wrap;overflow-wrap:anywhere}.meta{font-size:13px}.tags{display:flex;gap:10px;flex-wrap:wrap}.tags a{background:#edf1fe;border-radius:16px;padding:3px 10px}.actions{display:flex;align-items:center;gap:16px;margin-top:18px;flex-wrap:wrap}.actions form,.inline{display:inline;margin:0}button,.primary{cursor:pointer;border:1px solid #ced3df;background:white;border-radius:8px;padding:8px 14px;font:inherit;color:#25345d}.primary{display:inline-block;background:#315cd8;color:white;border:0;padding:10px 16px}.primary:hover{color:white}label{display:block;font-weight:600;margin:15px 0}input,textarea{width:100%;padding:11px;border:1px solid #cdd2de;border-radius:8px;font:inherit;display:block;margin-top:7px}.narrow{max-width:560px}.message{background:#fff7d6;border:1px solid #f5e29b;border-radius:8px;padding:12px 16px}.hint{font-size:13px}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    background: #f3f5f9;
+    color: #202638;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin-bottom: 24px;
+}
+
+section {
+    margin-bottom: 26px;
+}
+
+.user-card, .item-card, .panel {
+    padding: 20px;
+    margin-bottom: 14px;
+    background: #ffffff;
+    border: 1px solid #dfe4ed;
+    border-radius: 12px;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.item-card h3 {
+    margin-top: 0;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.form {
+    display: grid;
+    gap: 12px;
+    max-width: 420px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #cbd2df;
+    border-radius: 7px;
+}
+
+button {
+    width: fit-content;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.delete-button {
+    background: #dc2626;
+}
+
+.delete-button:hover {
+    background: #b91c1c;
+}
+
+.hint {
+    color: #687386;
+    font-size: 14px;
+}
